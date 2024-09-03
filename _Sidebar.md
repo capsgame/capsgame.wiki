@@ -11,5 +11,6 @@
 - [Рюкзак с $GUM](https://github.com/capsgame/capsgame/wiki/Рюкзак-с-$GUM)
 - [Паки](https://github.com/capsgame/capsgame/wiki/Паки)
 - [NFT](https://github.com/capsgame/capsgame/wiki/NFT)
+- [FAQ](https://github.com/capsgame/capsgame/wiki/FAQ)
 
 # CapsGame Wiki
