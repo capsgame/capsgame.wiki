@@ -23,3 +23,4 @@
 - [Cap Upgrade](https://github.com/capsgame/capsgame/wiki/Cap-Upgrade)
 - [Quests](https://github.com/capsgame/capsgame/wiki/Quests)
 - [Backpack with $GUM](https://github.com/capsgame/capsgame/wiki/Backpack-with-$GUM)
+- [Packs](https://github.com/capsgame/capsgame/wiki/Packs)
