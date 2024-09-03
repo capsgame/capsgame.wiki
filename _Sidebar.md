@@ -1,4 +1,4 @@
-# База знаний CapsGame
+# [RU] База знаний CapsGame
 - [Добро пожаловать в CapsGame](https://github.com/capsgame/capsgame/wiki/Добро-пожаловать-в-CapsGame!)
 - [Что такое CapsGame?](https://github.com/capsgame/capsgame/wiki/Что-такое-CapsGame%3F)
 - [Как играть в PvP?](https://github.com/capsgame/capsgame/wiki/Как-играть-в-PVP%3F)
@@ -13,4 +13,5 @@
 - [NFT](https://github.com/capsgame/capsgame/wiki/NFT)
 - [FAQ](https://github.com/capsgame/capsgame/wiki/FAQ)
 
-# CapsGame Wiki
+# [EN] CapsGame Wiki
+- [Welcome to CapsGame](https://github.com/capsgame/capsgame/wiki/Welcome-to-CapsGame!)
