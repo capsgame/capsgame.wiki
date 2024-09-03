@@ -1,3 +1,5 @@
+![5](https://github.com/user-attachments/assets/ee3e8d71-d43e-41d1-a845-c062e91dea98)
+
 We are glad to see you here! We are the CapsGame team, and this is where you can find answers to all your questions.
 
 Since our game is always evolving, we do our best to update this space regularly. To stay in the loop with all the new changes, follow us on [Telegram](https://t.me/CapsGame).
