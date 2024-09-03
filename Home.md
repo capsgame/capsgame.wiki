@@ -27,6 +27,7 @@
 - [Quests](https://github.com/capsgame/capsgame/wiki/Quests)
 - [$GUM](https://github.com/capsgame/capsgame/wiki/$GUM!)
 - [Backpack with $GUM](https://github.com/capsgame/capsgame/wiki/Backpack-with-$GUM)
+- [Leaderboard](https://github.com/capsgame/capsgame/wiki/Leaderboard)
 - [Packs](https://github.com/capsgame/capsgame/wiki/Packs)
 - [NFTs](https://github.com/capsgame/capsgame/wiki/NFTs)
 - [F.A.Q.](https://github.com/capsgame/capsgame/wiki/F.A.Q.)
