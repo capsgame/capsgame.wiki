@@ -1,4 +1,4 @@
-![5](https://github.com/user-attachments/assets/c91aaf34-2fc7-4711-a78f-b57dcdbc6572)
+![5](https://github.com/user-attachments/assets/ee3e8d71-d43e-41d1-a845-c062e91dea98)
 
 👋 Greetings and welcome to the CapsGame Wiki! Your go-to resource for all your questions.
 
