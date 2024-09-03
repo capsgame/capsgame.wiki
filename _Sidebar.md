@@ -25,3 +25,4 @@
 - [Backpack with $GUM](https://github.com/capsgame/capsgame/wiki/Backpack-with-$GUM)
 - [Packs](https://github.com/capsgame/capsgame/wiki/Packs)
 - [NFTs](https://github.com/capsgame/capsgame/wiki/NFTs)
+- [F.A.Q.](https://github.com/capsgame/capsgame/wiki/F.A.Q.)
