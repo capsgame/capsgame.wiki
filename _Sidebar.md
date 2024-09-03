@@ -15,3 +15,4 @@
 
 # [EN] CapsGame Wiki
 - [Welcome to CapsGame](https://github.com/capsgame/capsgame/wiki/Welcome-to-CapsGame!)
+- [About CapsGame](https://github.com/capsgame/capsgame/wiki/About-CapsGame)
