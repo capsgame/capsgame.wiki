@@ -9,5 +9,6 @@
 - [Задания](https://github.com/capsgame/capsgame/wiki/Задания)
 - [$GUM](https://github.com/capsgame/capsgame/wiki/$GUM)
 - [Рюкзак с $GUM](https://github.com/capsgame/capsgame/wiki/Рюкзак-с-$GUM)
+- [Паки](https://github.com/capsgame/capsgame/wiki/Паки)
 
 # CapsGame Wiki
