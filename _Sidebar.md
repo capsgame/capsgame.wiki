@@ -16,10 +16,10 @@
 # [EN] CapsGame Wiki
 - [Welcome to CapsGame](https://github.com/capsgame/capsgame/wiki/Welcome-to-CapsGame!)
 - [About CapsGame](https://github.com/capsgame/capsgame/wiki/About-CapsGame)
-- [PvP: How to Play](https://github.com/capsgame/capsgame/wiki/PvP:-How-to-Play%3F)
+- [PvP: How to Play](https://github.com/capsgame/capsgame/wiki/PvP:-How-to-Play)
 - [Caps' Grade and Power](https://github.com/capsgame/capsgame/wiki/Caps’-Grades-and-Power)
 - [PvP: How Is the Winner Decided?](https://github.com/capsgame/capsgame/wiki/PvP:-How-Is-the-Winner-Decided%3F)
-- [PvE: How to Play](https://github.com/capsgame/capsgame/wiki/PvE:-How-to-Play%3F)
+- [PvE: How to Play](https://github.com/capsgame/capsgame/wiki/PvE:-How-to-Play)
 - [Cap Upgrade](https://github.com/capsgame/capsgame/wiki/Cap-Upgrade)
 - [Quests](https://github.com/capsgame/capsgame/wiki/Quests)
 - [Backpack with $GUM](https://github.com/capsgame/capsgame/wiki/Backpack-with-$GUM)
