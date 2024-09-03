@@ -1,3 +1,5 @@
+![5](https://github.com/user-attachments/assets/c91aaf34-2fc7-4711-a78f-b57dcdbc6572)
+
 👋 Greetings and welcome to the CapsGame Wiki! Your go-to resource for all your questions.
 
 **[RU] База знаний CapsGame**
