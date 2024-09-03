@@ -22,3 +22,4 @@
 - [PvE: How to Play](https://github.com/capsgame/capsgame/wiki/PvE:-How-to-Play%3F)
 - [Cap Upgrade](https://github.com/capsgame/capsgame/wiki/Cap-Upgrade)
 - [Quests](https://github.com/capsgame/capsgame/wiki/Quests)
+- [Backpack with $GUM](https://github.com/capsgame/capsgame/wiki/Backpack-with-$GUM)
