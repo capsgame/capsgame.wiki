@@ -1,1 +1,1 @@
-Greetings and welcome to the CapsGame Wiki! Your go-to resource for all your questions.
+👋 Greetings and welcome to the CapsGame Wiki! Your go-to resource for all your questions.
