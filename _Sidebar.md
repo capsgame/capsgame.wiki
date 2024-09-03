@@ -7,5 +7,7 @@
 - [Как играть в PvE](https://github.com/capsgame/capsgame/wiki/Как-играть-в-PvE%3F)
 - [Улучшение фишек](https://github.com/capsgame/capsgame/wiki/Улучшение-фишек)
 - [Задания](https://github.com/capsgame/capsgame/wiki/Задания)
+- [$GUM](https://github.com/capsgame/capsgame/wiki/$GUM)
+- [Рюкзак с $GUM](https://github.com/capsgame/capsgame/wiki/Рюкзак-с-$GUM)
 
 # CapsGame Wiki
