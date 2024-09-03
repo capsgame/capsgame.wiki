@@ -21,3 +21,4 @@
 - [PvP: How Is the Winner Decided?](https://github.com/capsgame/capsgame/wiki/PvP:-How-Is-the-Winner-Decided%3F)
 - [PvE: How to Play](https://github.com/capsgame/capsgame/wiki/PvE:-How-to-Play%3F)
 - [Cap Upgrade](https://github.com/capsgame/capsgame/wiki/Cap-Upgrade)
+- [Quests](https://github.com/capsgame/capsgame/wiki/Quests)
