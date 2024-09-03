@@ -11,6 +11,7 @@
 - [Задания](https://github.com/capsgame/capsgame/wiki/Задания)
 - [$GUM](https://github.com/capsgame/capsgame/wiki/$GUM)
 - [Рюкзак с $GUM](https://github.com/capsgame/capsgame/wiki/Рюкзак-с-$GUM)
+- [Рейтинг](https://github.com/capsgame/capsgame/wiki/Рейтинг)
 - [Паки](https://github.com/capsgame/capsgame/wiki/Паки)
 - [NFT](https://github.com/capsgame/capsgame/wiki/NFT)
 - [FAQ](https://github.com/capsgame/capsgame/wiki/FAQ)
