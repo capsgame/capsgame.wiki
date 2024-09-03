@@ -3,3 +3,14 @@ We are glad to see you here! We are the CapsGame team, and this is where you can
 Since our game is always evolving, we do our best to update this space regularly. To stay in the loop with all the new changes, follow us on [Telegram](https://t.me/CapsGame).
 
 Now, let's explore the world of CapsGame together!
+
+- [About CapsGame](https://github.com/capsgame/capsgame/wiki/About-CapsGame)
+- [PvP: How to Play](https://github.com/capsgame/capsgame/wiki/PvP:-How-to-Play)
+- [Caps' Grade and Power](https://github.com/capsgame/capsgame/wiki/Caps’-Grades-and-Power)
+- [PvP: How Is the Winner Decided?](https://github.com/capsgame/capsgame/wiki/PvP:-How-Is-the-Winner-Decided%3F)
+- [PvE: How to Play](https://github.com/capsgame/capsgame/wiki/PvE:-How-to-Play)
+- [Cap Upgrade](https://github.com/capsgame/capsgame/wiki/Cap-Upgrade)
+- [Quests](https://github.com/capsgame/capsgame/wiki/Quests)
+- [Backpack with $GUM](https://github.com/capsgame/capsgame/wiki/Backpack-with-$GUM)
+- [Packs](https://github.com/capsgame/capsgame/wiki/Packs)
+- [NFTs](https://github.com/capsgame/capsgame/wiki/NFTs)
