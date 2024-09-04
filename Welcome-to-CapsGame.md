@@ -4,7 +4,15 @@ We are glad to see you here! We are the CapsGame team, and this is where you can
 
 Since our game is always evolving, we do our best to update this space regularly. To stay in the loop with all the new changes, follow us on [Telegram](https://t.me/CapsGame).
 
+To warn you against scammers, pay attention to the official resources:
+
+:zap:️ Official NFT collection: [EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd](https://getgems.io/collection/EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd)
+
+:zap:️ Official wallet address: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy
+
 Now, let's explore the world of CapsGame together!
+
+## Pages
 
 - [About CapsGame](https://github.com/capsgame/capsgame/wiki/About-CapsGame)
 - [PvP: How to Play](https://github.com/capsgame/capsgame/wiki/PvP:-How-to-Play)
@@ -19,7 +27,3 @@ Now, let's explore the world of CapsGame together!
 - [Packs](https://github.com/capsgame/capsgame/wiki/Packs)
 - [NFTs](https://github.com/capsgame/capsgame/wiki/NFTs)
 - [F.A.Q.](https://github.com/capsgame/capsgame/wiki/F.A.Q.)
-
-:zap:️ Official NFT collection: [EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd](https://getgems.io/collection/EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd)
-
-:zap:️ Official wallet address: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy
