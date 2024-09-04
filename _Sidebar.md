@@ -15,7 +15,7 @@
 - [FAQ](https://github.com/capsgame/capsgame/wiki/FAQ)
 
 # [EN] CapsGame Wiki
-- [Welcome to CapsGame](https://github.com/capsgame/capsgame/wiki/Welcome-to-CapsGame!)
+- [Welcome to CapsGame](https://github.com/capsgame/capsgame/wiki/Welcome-to-CapsGame)
 - [About CapsGame](https://github.com/capsgame/capsgame/wiki/About-CapsGame)
 - [PvP: How to Play](https://github.com/capsgame/capsgame/wiki/PvP:-How-to-Play)
 - [Caps' Grade and Power](https://github.com/capsgame/capsgame/wiki/Caps’-Grades-and-Power)
