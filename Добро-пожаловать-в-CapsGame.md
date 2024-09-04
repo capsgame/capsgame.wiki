@@ -4,7 +4,16 @@
 
 Мы стараемся своевременно обновлять базу знаний, но чтобы точно ничего не пропустить, следи за последними обновлениями в [Telegram](https://t.me/CapsGameRu).
 
+Чтобы предостеречь тебя от мошенников, обрати внимание на официальные ресурсы:
+
+⚡️ Официальная NFT-коллекция: [EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd](https://getgems.io/collection/EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd)
+
+⚡️ Официальный адрес игры: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy
+
+
 А теперь — к самому интересному!
+
+## Разделы
 
 - [Что такое CapsGame?](https://github.com/capsgame/capsgame/wiki/Что-такое-CapsGame%3F)
 - [Как играть в PvP?](https://github.com/capsgame/capsgame/wiki/Как-играть-в-PVP%3F)
@@ -19,9 +28,3 @@
 - [Паки](https://github.com/capsgame/capsgame/wiki/Паки)
 - [NFT](https://github.com/capsgame/capsgame/wiki/NFT)
 - [FAQ](https://github.com/capsgame/capsgame/wiki/FAQ)
-
-
-
-⚡️ Официальная NFT-коллекция: [EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd](https://getgems.io/collection/EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd)
-
-⚡️ Официальный адрес игры: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy
