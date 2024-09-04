@@ -1,6 +1,11 @@
 ![5](https://github.com/user-attachments/assets/ee3e8d71-d43e-41d1-a845-c062e91dea98)
 
-👋 Greetings and welcome to the CapsGame Wiki! Your go-to resource for all your questions.
+## 👋 Greetings and welcome to the CapsGame Wiki! Your go-to resource for all your questions.
+
+:zap:️ Official NFT collection: EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd
+
+:zap:️ Official wallet address: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy
+
 
 **[RU] База знаний CapsGame**
 - [Добро пожаловать в CapsGame](https://github.com/capsgame/capsgame/wiki/Добро-пожаловать-в-CapsGame)
@@ -33,3 +38,5 @@
 - [Packs](https://github.com/capsgame/capsgame/wiki/Packs)
 - [NFTs](https://github.com/capsgame/capsgame/wiki/NFTs)
 - [F.A.Q.](https://github.com/capsgame/capsgame/wiki/F.A.Q.)
+
+
