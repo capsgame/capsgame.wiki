@@ -3,7 +3,7 @@ Any cap can be converted into an NFT by selecting the 'Convert to NFT' option an
 
 Once the cap has become an NFT, it can be transferred to a wallet. ⚠️ In this case, this cap will no longer be available in the game.
 
-⚡️ Official NFT collection: `EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd`.
+⚡️ Official NFT collection: [EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd](https://getgems.io/collection/EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd).
 
 # Importing NFTs into the game 
 To import an NFT into the game, you need to:
