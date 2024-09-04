@@ -4,7 +4,7 @@
 
 После того, как фишка стала NFT, её можно вывести на кошелёк. ⚠️ В этом случае эта фишка будет недоступна в игре.
 
-Адрес официальной коллекции: `EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd`.
+Адрес официальной коллекции: [EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd](https://getgems.io/collection/EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd)
 
 # Ввод NFT в игру
 
