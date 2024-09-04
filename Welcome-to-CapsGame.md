@@ -19,3 +19,7 @@ Now, let's explore the world of CapsGame together!
 - [Packs](https://github.com/capsgame/capsgame/wiki/Packs)
 - [NFTs](https://github.com/capsgame/capsgame/wiki/NFTs)
 - [F.A.Q.](https://github.com/capsgame/capsgame/wiki/F.A.Q.)
+
+:zap:️ Official NFT collection: [EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd](https://getgems.io/collection/EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd)
+
+:zap:️ Official wallet address: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy
