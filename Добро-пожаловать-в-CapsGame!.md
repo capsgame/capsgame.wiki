@@ -19,3 +19,9 @@
 - [Паки](https://github.com/capsgame/capsgame/wiki/Паки)
 - [NFT](https://github.com/capsgame/capsgame/wiki/NFT)
 - [FAQ](https://github.com/capsgame/capsgame/wiki/FAQ)
+
+
+
+⚡️ Официальная NFT-коллекция: EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd
+
+⚡️ Официальный адрес игры: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy
