@@ -10,7 +10,7 @@ For example:
 
 # Even Bets Battle
 
-If you put down a different number of caps, but it's the same as your opponent's count (like 2, 3, 4, 5 or 6), your caps and your opponent's caps are randomly paired up and go head-to-head. In each randomly chosen pair, the cap with the higher power wins over the one with less power. For example:
+If you put down a different number of caps, but it's the same as your opponent's count (like 2, 3, 4, 5 or 6), your caps and your opponent's caps are randomly paired up and go head-to-head. In randomly selected pairs, the logic is the same: the cap with the higher randomly rolled power (within its power range) wins the cap with the lower power. For example:
 
 - You put down two Rare caps (each with a power range of 6 to 17).
 - The other player puts down two Common caps (each with a power range of 1 to 12).
