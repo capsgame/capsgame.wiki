@@ -8,13 +8,13 @@ Both your caps and the bot’s caps have three main stats:
 2. **Power**: Determined by the cap’s grade, higher-grade caps hit harder.
 3. **Faction** is determined by the collection to which the cap belongs and affects various game combinations. There are three factions in the game: ❄️ Ice, ☀️ Sun, and 🔥 Flame. Each faction has a bonus that enhances attacks:
 
-   ☀️ ⚔️ ❄️ = Attack enhancement
+   ☀️ ⚔️ ❄️ = **30%** attack enhancement
 
-   ❄️ ⚔️ 🔥 = Attack enhancement
+   ❄️ ⚔️ 🔥 = **30%** attack enhancement
 
-   🔥 ⚔️ ☀️ = Attack enhancement
+   🔥 ⚔️ ☀️ = **30%** attack enhancement
 
-   If a squad is entirely composed of caps from one collection, each hit will have an additional enhancement.
+   If a squad is entirely composed of caps from one collection, each hit will receive an **additional 30% enhancement**.
 
 
 # Game Mechanics
