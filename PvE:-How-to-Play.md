@@ -14,7 +14,7 @@ Both your caps and the bot’s caps have three main stats:
 
    🔥 ⚔️ ☀️ = Attack enhancement
 
-   If a squad is entirely composed of caps from one faction, each hit will have an additional enhancement.
+   If a squad is entirely composed of caps from one collection, each hit will have an additional enhancement.
 
 
 # Game Mechanics
