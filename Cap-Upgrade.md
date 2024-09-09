@@ -8,7 +8,7 @@ To boost your cap, just hit the 'Upgrade to...' button. You’ll need a certain 
 | Common+ | Rare | Two any Common+ caps of the same collection. | 1000 |
 | Rare | Rare+ | The same Rare cap of the same collection. | 3000 |
 | Rare+ | Epic | Two any Rare+ caps of the same collection. | 6000 |
-| Epic | Epic+ | The same Epic cap of the same collection. The same Rare+ cap of the same collection. | 10000 |
+| Epic | Epic+ | The same two Epic caps of the same collection. | 10000 |
 | Epic+ | Legend | Any Epic+ cap of the same collection. | 15000 |
 | Legend | Legend+ | Any Epic+ cap of the same collection. | 25000 |
 | Legend+ | Diamond | The same two Rare+ caps of the same collection. | 40000 |
