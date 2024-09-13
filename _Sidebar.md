@@ -13,6 +13,7 @@
 - [Паки](https://github.com/capsgame/capsgame/wiki/Паки)
 - [NFT](https://github.com/capsgame/capsgame/wiki/NFT)
 - [FAQ](https://github.com/capsgame/capsgame/wiki/FAQ)
+- [Правила](https://github.com/capsgame/capsgame/wiki/Правила)
 
 # [EN] CapsGame Wiki
 - [Welcome to CapsGame](https://github.com/capsgame/capsgame/wiki/Welcome-to-CapsGame)
@@ -29,3 +30,4 @@
 - [Packs](https://github.com/capsgame/capsgame/wiki/Packs)
 - [NFTs](https://github.com/capsgame/capsgame/wiki/NFTs)
 - [F.A.Q.](https://github.com/capsgame/capsgame/wiki/F.A.Q.)
+- [Rules](https://github.com/capsgame/capsgame/wiki/Rules)
