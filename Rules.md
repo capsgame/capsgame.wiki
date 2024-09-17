@@ -1,4 +1,4 @@
-⚠️ CapsGame has a few rules: violating these rules will result in a ban. Please make sure you read them carefully.
+⚠️ CapsGame has a few rules: violation of the rules may result in a ban or loss of resources. Please make sure you read them carefully.
 
 # Do Not Use Multiple Accounts
 
