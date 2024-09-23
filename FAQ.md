@@ -19,5 +19,5 @@
 
 
 # У меня возникла техническая проблема, что делать?
-Во-первых, не переживай, мы поможем со всем разобраться! Во-вторых, отправь свою проблему в [эту форму](https://docs.google.com/forms/d/e/1FAIpQLSdRM_59ichvpIi-YMK3bOMYxx9OoKplVGw1_2t62jwOajpzGg/viewform?usp=sf_link).
+Во-первых, не переживай, мы поможем со всем разобраться! Во-вторых, отправь свою проблему в [чат поддержки](https://t.me/CapsGameChatRu/4). Если проблема не блокирует игровой процесс или ты хочешь предложить улучшение, то отправь своё предложение в [эту форму](https://docs.google.com/forms/d/e/1FAIpQLSdRM_59ichvpIi-YMK3bOMYxx9OoKplVGw1_2t62jwOajpzGg/viewform?usp=sf_link)
 
