@@ -22,4 +22,4 @@ Different score thresholds for players and squads are set in each league.
 | Diamond | > 118,800 | > 13,370,000 | 
 
 # How the ranking table is formed 
-The ranking table is based on players' unique collections. The more caps a player has, the higher their level, and the more complete collections they have, the higher they climb in the rankings.
+The ranking table is based on players' unique collections. The more caps a player has, the higher their level, and the more complete collections they have, the higher they climb in the rankings.  Each completed collection adds +30% to the ranking. Accordingly, if you have 2 fully completed collections, that’s +60% to your ranking, and so on.
