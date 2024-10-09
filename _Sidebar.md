@@ -13,6 +13,7 @@
 - [Рейтинг](https://github.com/capsgame/capsgame/wiki/Рейтинг)
 - [Паки](https://github.com/capsgame/capsgame/wiki/Паки)
 - [NFT](https://github.com/capsgame/capsgame/wiki/NFT)
+- [Программа амбассадоров](https://github.com/capsgame/capsgame/wiki/Программа-амбассадоров)
 - [FAQ](https://github.com/capsgame/capsgame/wiki/FAQ)
 - [Правила](https://github.com/capsgame/capsgame/wiki/Правила)
 
@@ -31,5 +32,6 @@
 - [Leaderboard](https://github.com/capsgame/capsgame/wiki/Leaderboard)
 - [Packs](https://github.com/capsgame/capsgame/wiki/Packs)
 - [NFTs](https://github.com/capsgame/capsgame/wiki/NFTs)
+- [Ambassador Program](https://github.com/capsgame/capsgame/wiki/Ambassador-Program)
 - [F.A.Q.](https://github.com/capsgame/capsgame/wiki/F.A.Q.)
 - [Rules](https://github.com/capsgame/capsgame/wiki/Rules)
