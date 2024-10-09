@@ -1,6 +1,8 @@
 🤗 We love it when people genuinely recommend our game, and that's what our Ambassador Program is all about!
  # Ambassador Program Mechanics
 
+# Ambassador Program Mechanics
+
 It’s simple: the Ambassador Program runs on referral links. Just hop into the bot at [CapsGameBot](https://t.me/CapsGameBot), run the /invite command, and grab your unique referral link. Then, share it with whoever you want to bring into the game!
 
 # Ambassador Program Bonuses
