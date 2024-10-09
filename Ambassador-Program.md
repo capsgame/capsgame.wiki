@@ -1,5 +1,4 @@
 🤗 We love it when people genuinely recommend our game, and that's what our Ambassador Program is all about!
- # Ambassador Program Mechanics
 
 # Ambassador Program Mechanics
 
