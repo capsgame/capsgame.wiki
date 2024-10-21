@@ -5,7 +5,7 @@ The mechanics of the game tie back to the caps' grade and power, visit this page
 If you bet one cap against another player's cap, it's pretty straightforward! For each cap, power is randomly determined within its power range, and the cap with the higher power wins. The winner gets both caps.
 For example:
 - You placed a Common cap (power range: 1–12).
-- The other player placed a Common+ cap (power range: 3–14).
+- The other player placed a Common cap (power range: 1–12).
 - Your cap's power rolled to 6, and the opponent's cap rolled a 5. In this case, you win and take both caps!
 
 # Multi-Cap Battle with Equal Grades
