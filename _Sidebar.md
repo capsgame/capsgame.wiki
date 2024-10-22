@@ -6,6 +6,7 @@
 - [Как определяется победитель в PvP?](https://github.com/capsgame/capsgame/wiki/Как-определяется-победитель-в-PvP%3F)
 - [Обмен фишками](https://github.com/capsgame/capsgame/wiki/Обмен-фишками)
 - [Как играть в PvE?](https://github.com/capsgame/capsgame/wiki/Как-играть-в-PvE%3F)
+- [Режим «Безумие фишек»](https://github.com/capsgame/capsgame/wiki/Безумие-фишек)
 - [Улучшение фишек](https://github.com/capsgame/capsgame/wiki/Улучшение-фишек)
 - [Задания](https://github.com/capsgame/capsgame/wiki/Задания)
 - [$GUM](https://github.com/capsgame/capsgame/wiki/$GUM)
