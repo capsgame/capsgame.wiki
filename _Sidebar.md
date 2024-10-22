@@ -26,6 +26,7 @@
 - [PvP: How Is the Winner Decided?](https://github.com/capsgame/capsgame/wiki/PvP:-How-Is-the-Winner-Decided%3F)
 - [Swapping](https://github.com/capsgame/capsgame/wiki/Swapping)
 - [PvE: How to Play](https://github.com/capsgame/capsgame/wiki/PvE:-How-to-Play)
+- [Cap Madness](https://github.com/capsgame/capsgame/wiki/Cap-Madness)
 - [Cap Upgrade](https://github.com/capsgame/capsgame/wiki/Cap-Upgrade)
 - [Quests](https://github.com/capsgame/capsgame/wiki/Quests)
 - [$GUM](https://github.com/capsgame/capsgame/wiki/$GUM!)
