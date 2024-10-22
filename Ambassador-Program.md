@@ -10,35 +10,35 @@ It’s simple: the Ambassador Program runs on referral links. Just hop into the 
 
 | Referred Players  | Bonus, $GUM | Total Bonus, $GUM  |
 | ------------- | ------------- | ------------- | 
-| 1 | 500 | 500 | 
-| 3 | 1 000 | 1 500 | 
-| 5 | 2 000 | 3 500 | 
-| 10 | 3 000 | 6 500| 
-| 25 | 4 000 | 10 500 |
-| 50 | 5 000 | 15 500 | 
-| 100 | 10 000 | 25 500 | 
-| 250 | 10 000 | 35 500 | 
+| 1 | 1 500 | 1 500 | 
+| 3 | 3 000 | 4 500 | 
+| 5 | 6 000 | 10 500 | 
+| 10 | 9 000 | 19 500| 
+| 25 | 12 000 | 31 500 |
+| 50 | 15 000 | 46 500 | 
+| 100 | 30 000 | 76 500 | 
+| 250 | 30 000 | 106 500 | 
 
-That means if you refer 3 players, you'll get 500 + 1,000 = 1,500 $GUM. And so on.
+That means if you refer 3 players, you'll get 1 500 + 3 000 =  4 500 $GUM. And so on.
 
 🎮 For **active players**, we offer additional bonuses that stack with the main ones:
 
 | Referred Active Players  | Bonus, $GUM | Total Bonus, $GUM  | Packs Bonus  | Total Packs Bonus  |
 | ------------- | ------------- | ------------- |  ------------- |  ------------- | 
-| 1 | 2 000 | 2 000 |  |  | 
-| 3 | 3 000 | 5 000 | 1 Common | 1 Common | 
-| 5 | 5 000 | 10 000 | 2 Common | 3 Common | 
-| 10 | 3 000 | 13 000| 1 Rare | 3 Common, 1 Rare | 
-| 25 | 7 000 | 20 000 | 2 Rare | 3 Common, 3 Rare | 
-| 50 | 5 000 | 25 000 | 4 Rare | 3 Common, 7 Rare | 
-| 100 | 5 000 | 30 000 | 1 Epic | 3 Common, 7 Rare, 1 Epic |
-| 250 | 5 000 | 35 000 | 1 Epic | 3 Common, 7 Rare, 2 Epic |
-| 500 | 10 000 | 45 000 | 2 Epic | 3 Common, 7 Rare, 4 Epic |
-| 1 000 | 10 000 | 55 000 | 1 Legend |3 Common, 7 Rare, 4 Epic, 1 Legend |
+| 1 | 6 000 | 6 000 |  |  | 
+| 3 | 9 000 | 15 000 | 1 Common | 1 Common | 
+| 5 | 15 000 | 30 000 | 2 Common | 3 Common | 
+| 10 | 9 000 | 39 000| 1 Rare | 3 Common, 1 Rare | 
+| 25 | 21 000 | 60 000 | 2 Rare | 3 Common, 3 Rare | 
+| 50 | 15 000 | 75 000 | 4 Rare | 3 Common, 7 Rare | 
+| 100 | 15 000 | 90 000 | 1 Epic | 3 Common, 7 Rare, 1 Epic |
+| 250 | 15 000 | 105 000 | 1 Epic | 3 Common, 7 Rare, 2 Epic |
+| 500 | 30 000 | 135 000 | 2 Epic | 3 Common, 7 Rare, 4 Epic |
+| 1 000 | 30 000 | 165 000 | 1 Legend |3 Common, 7 Rare, 4 Epic, 1 Legend |
 
 So, if you invite 5 players, and 3 of them are active, you'll receive:
 
-- (500 + 1,000 + 2,000) + (2,000 + 3,000) = 8,500 $GUM.
+- (1500 + 3 000 + 6 000) + (6 000 + 9 000) = 25 500 $GUM.
 
 - 1 Common pack.
 
