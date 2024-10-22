@@ -7,6 +7,6 @@ $GUM даёт возможность повышать уровень фишки.
 
 $GUM можно получить несколькими способами:
 - Играть с виртуальным противником в [PvE](https://github.com/capsgame/capsgame/wiki/Как-играть-в-PvE%3F) режиме. 
-- Играть в «Безумие фишек».
+- Играть в [«Безумие фишек»](https://github.com/capsgame/capsgame/wiki/Безумие-фишек).
 - Выполнять [задания](https://github.com/capsgame/capsgame/wiki/Задания).
 - Собирать $GUM в [рюкзаке с жвачками](https://github.com/capsgame/capsgame/wiki/Рюкзак-с-$GUM).
