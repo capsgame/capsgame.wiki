@@ -1,6 +1,8 @@
 # Minting and withdrawing NFTs
 Any cap can be converted into an NFT by selecting the 'Convert to NFT' option and paying a fee. The minting process usually takes 10-20 minutes.
 
+After turning a cap into an NFT, you can upgrade it all the way to Diamond grade. However, if you use this cap to upgrade another one, it will be burned.
+
 Once the cap has become an NFT, it can be transferred to a wallet. ⚠️ In this case, this cap will no longer be available in the game.
 
 ⚡️ Official NFT collection: [EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd](https://getgems.io/collection/EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd).
