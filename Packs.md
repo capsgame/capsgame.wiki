@@ -21,4 +21,4 @@ A pack is just a bunch of caps — three per pack, to be exact. The level of the
 - 2 random* caps
 
 
-_* Random caps come in levels like Common, Rare, Epic, or Legend. Common caps are the easiest to come by, followed by Rares, and so on. Land a Legend cap? You've hit the jackpot!_
+_* The rarity of caps is determined by probability and can be Common, Rare, Epic, or Legend. For example, in a Common pack, you might get a Common or Rare cap; in a Rare pack, you could get a Common, Rare, Epic, or Legend; and in Epic and Legend packs, you'll find Rare, Epic, or Legend caps. The chance of getting a Common cap is higher than Rare, and so on. But if you manage to get a Legend cap, you're definitely one lucky player!_
