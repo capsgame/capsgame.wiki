@@ -5,7 +5,7 @@ To boost your cap, just hit the 'Upgrade to...' button. You’ll need a certain 
 | Cap’s Grade  | Possible Upgrade  | Required Caps for Upgrade | Required $GUM |
 | ------------- | ------------- | ------------- | ------------- |
 | Common | Common+ | The same Common cap of the same collection. | 1,000 |
-| Common+ | Rare | Two any Common+ caps of the same collection. | 5,000 |
+| Common+ | Rare | Two any Common+ caps of the same collection. | 2,500 |
 | Rare | Rare+ | The same Rare cap of the same collection. | 10,000 |
 | Rare+ | Epic | Two any Rare+ caps of the same collection. | 20,000 |
 | Epic | Epic+ | The same two Epic caps of the same collection. | 40,000 |
