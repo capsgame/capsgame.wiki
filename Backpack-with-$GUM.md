@@ -6,12 +6,24 @@ The backpack has upgrades that increase the hourly accumulation of $GUM, as well
 | ------------- | ------------- | ------------- | ------------- |
 | Level 1  | 900 | 8 h |—|
 | Level 2  | 1,200 | 9 h | 780⭐️ |
-| Level 3  | 1,500 | 10 h | 1170⭐️ |
-| Level 4  | 1,800 | 11 h | 1626⭐️ |
-| Level 5  | 2,400 | 12 h | 1930⭐️ |
-| Level 6  | 3,000 | 13 h | 2800⭐️ |
-| Level 7  | 3,600 | 14 h | 3800⭐️ |
-| Level 8  | 4,500 | 15 h | 4300⭐️ |
-| Level 9  | 5,400 | 16 h | 5800⭐️ |
+| Level 3  | 1,500 | 10 h | 1,170⭐️ |
+| Level 4  | 1,800 | 11 h | 1,626⭐️ |
+| Level 5  | 2,400 | 12 h | 1,930⭐️ |
+| Level 6  | 3,000 | 13 h | 2,800⭐️ |
+| Level 7  | 3,600 | 14 h | 3,800⭐️ |
+| Level 8  | 4,500 | 15 h | 4,300⭐️ |
+| Level 9  | 5,400 | 16 h | 5,800⭐️ |
 
 💫The backpack has a secret pocket: when you periodically collect $GUM, bonus $GUM accumulates in the secret pocket. This is reflected on the progress bar.
+
+| Backpack level  | $GUM bonus |
+| ------------- | ------------- |
+| Level 1  | 7,200 | 
+| Level 2  | 10,800 |
+| Level 3  | 15,000 | 
+| Level 4  | 19,800 | 
+| Level 5  | 28,800 | 
+| Level 6  | 39,000 | 
+| Level 7  | 50,400 | 
+| Level 8  | 67,500 | 
+| Level 9  | 86,400 | 
