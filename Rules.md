@@ -2,7 +2,7 @@
 
 # Do Not Use Multiple Accounts
 
-Utilizing multiple accounts typically leads to unfair practices like cap farming, adversely affecting the game's balance. We advocate for fairness; therefore, using multiple accounts in CapsGame for farming or any other exploitative activity is not allowed.
+Utilizing multiple accounts typically leads to unfair practices like cap farming, adversely affecting the game's balance. We believe in fair play, so using your other accounts, as well as the accounts of friends or family members, in CapsGame for farming, upgrading caps, or other similar activities is prohibited. This also includes sending a large number of caps from another player's inactive account.
 
 # Do Not Use Undocumented Features
 
