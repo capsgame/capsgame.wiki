@@ -10,4 +10,4 @@ Once the cap has become an NFT, it can be transferred to a wallet. ⚠️ In thi
 # Importing NFTs into the game 
 To import an NFT into the game, you need to:
 1. Link the wallet in the game from which the token will be added.
-1. Send the NFT from this wallet to ⚡️the official game address `EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy` or `capsgame.ton`. Within 30 minutes, the NFT will be in the game!
+1. Send the NFT from this wallet to ⚡️the official game address `EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy` or `capsgame.ton` (if your wallet supports ton.dns). Within 30 minutes, the NFT will be in the game!
