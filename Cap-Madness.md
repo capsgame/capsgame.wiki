@@ -5,6 +5,7 @@ Cap Madness is a mode where you can keep battling a bot endlessly. The key diffe
 - After beating an opponent, the next one jumps right in.
 - Starting from the second round, you get to pick upgrades for your caps.
 - Your caps' health doesn’t automatically refill in the next round unless you’ve chosen the right upgrade.
+- Completed rounds bring rewards once a day. This means that if you complete 6 rounds and lose on the 7th, you’ll receive a reward for the 6 rounds. However, if you reach the 7th round again on the same day, the reward won’t be given again. The next day, everything resets!
 
 The main goal is simple: beat as many opponents as you can!
 
@@ -35,5 +36,5 @@ After each round, you’ll get to pick one upgrade from three options. The upgra
 - Boost the cap's power by a certain amount.
 
 # $GUM
-
-Each round you complete in Cap Madness mode earns you 100 $GUM.
+The rewards for completing the "Caps Madness" mode are divided by rounds and are awarded once a day for each round. No reward is given for replaying the same round on the same day.
+Each round in "Caps Madness" mode grants a specific amount of $GUM: round 1 gives 300 $GUM, and each subsequent round adds +100 $GUM compared to the previous one. For example, round 2 gives 400 $GUM, round 3 gives 500 $GUM, and so on.
