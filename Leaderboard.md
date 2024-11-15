@@ -14,12 +14,25 @@ There are two types of ranking tables in each league: one for players and one fo
 Different score thresholds for players and squads are set in each league.
 | League  | Score thresholds for players | Score thresholds for squads |
 | ------------- | ------------- | ------------- | 
-| Bronze | 0 - 1,999 | 0 - 149,999 | 
-| Iron | 2,000 - 6,599 | 150,000 - 629,999 | 
-| Silver | 6,600 - 19,799 | 630,000 - 1,859,999 | 
-| Gold | 19,800 - 39,599 | 1,860,000 - 4,459,999| 
-| Platinum | 39,600 - 118,799 | 4,460,000 - 13,369,999 |
-| Diamond | > 118,800 | > 13,370,000 | 
+| Bronze | 0 - 2 499 | 0 - 379 999 | 
+| Iron | 2 500 - 11 999 | 380 000 - 1 799 999 | 
+| Silver | 12 000 - 59 999 | 1 800 000 - 8 999 999 | 
+| Gold | 60 000 - 139 999 | 9 000 000 - 20 999 999| 
+| Platinum | 140 000 - 499 999 | 21 000 000 - 74 999 999 |
+| Diamond | > 500 000 | > 75 000 000 | 
 
 # How the ranking table is formed 
-The ranking table is based on players' unique collections. The more caps a player has, the higher their level, and the more complete collections they have, the higher they climb in the rankings.  Each completed collection adds +30% to the ranking. Accordingly, if you have 2 fully completed collections, that’s +60% to your ranking, and so on.
+The ranking table is based on players' unique collections. The more caps a player has, the higher their level, and the more complete collections they have, the higher they climb in the rankings. 
+
+Rank takes into account the level of caps in your full collections. The higher the grade of your collection, the more ranking points you earn. The grade of your full collection is determined by the cap with the lowest grade in it:
+- Common: +10% of your total ranking points
+- Common+: +20% of your total ranking points
+- Rare: +30% of your total ranking points
+- Rare+: +40% of your total ranking points
+- Epic: +50% of your total ranking points
+- Epic+: +60% of your total ranking points
+- Legend: +70% of your total ranking points
+- Legend+: +80% of your total ranking points
+- Diamond: +90% of your total ranking points
+
+For example, if you’ve completed a full collection of 9 caps, with 6 Rare caps and 3 Epic caps, your collection grade would be earning you +30% of your total ranking points.
