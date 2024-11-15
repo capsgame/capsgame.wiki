@@ -10,8 +10,9 @@ On the screen, you’ll see a list of all available swap offers.
 
 To **offer a cap or caps for a swap**, you need to:
 1. Tap the create swap offer button (‘+’).
-2. Select the caps for the swap.
-3. Tap the ‘Create a swap’ button.
+1. Select the caps for the swap.
+1. Select the collections you want in exchange. Choose specific caps from these collections that you’re interested in, or select "ANY" if you’re open to any caps from these collections.
+1. Tap the ‘Create a swap’ button.
 
 After that, your offer will appear in the list of available swap offers.
 
