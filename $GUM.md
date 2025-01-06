@@ -10,3 +10,4 @@ $GUM можно получить несколькими способами:
 - Играть в [«Безумие фишек»](https://github.com/capsgame/capsgame/wiki/Безумие-фишек).
 - Выполнять [задания](https://github.com/capsgame/capsgame/wiki/Задания).
 - Собирать $GUM в [рюкзаке с жвачками](https://github.com/capsgame/capsgame/wiki/Рюкзак-с-$GUM).
+- Приобрести $GUM во внутриигровом магазине
