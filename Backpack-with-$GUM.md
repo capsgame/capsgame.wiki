@@ -4,7 +4,7 @@ The backpack has upgrades that increase the hourly accumulation of $GUM, as well
 
 | Backpack level  | $GUM per hour | Fill time | Upgrade price | Upgrade price USDT
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Level 1  | 900 | 8 h |—|
+| Level 1  | 900 | 8 h |—|—|
 | Level 2  | 1,200 | 9 h | 780⭐️ | ~11.7$ |
 | Level 3  | 1,500 | 10 h | 1,170⭐️ | ~17.55$ |
 | Level 4  | 1,800 | 11 h | 1,626⭐️ | ~24.4$ |
