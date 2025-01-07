@@ -10,6 +10,8 @@ To warn you against scammers, pay attention to the official resources:
 
 :zap:️ Official wallet address: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy
 
+:zap:️ Web version of the game: [play.capsgame.tg](https://play.capsgame.tg/)
+
 Now, let's explore the world of CapsGame together!
 
 ## Pages
