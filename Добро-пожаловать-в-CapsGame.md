@@ -10,7 +10,7 @@
 
 ⚡️ Официальный адрес игры: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy
 
-⚡️ Веб версия игры: play.capsgame.tg
+⚡️ Веб версия игры: [play.capsgame.tg](https://play.capsgame.tg/)
 
 
 А теперь — к самому интересному!
