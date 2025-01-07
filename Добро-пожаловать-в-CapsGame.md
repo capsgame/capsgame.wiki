@@ -8,7 +8,8 @@
 
 ⚡️ Официальная NFT-коллекция: [EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd](https://getgems.io/collection/EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd)
 
-⚡️ Официальный адрес игры: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy / CapsGame.ton
+⚡️ Официальный адрес игры: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy
+CapsGame.ton
 
 ⚡️ Веб версия игры: [play.capsgame.tg](https://play.capsgame.tg/)
 
