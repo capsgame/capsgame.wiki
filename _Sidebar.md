@@ -14,6 +14,7 @@
 - [Рейтинг](https://github.com/capsgame/capsgame/wiki/Рейтинг)
 - [Паки](https://github.com/capsgame/capsgame/wiki/Паки)
 - [NFT](https://github.com/capsgame/capsgame/wiki/NFT)
+- [Маркетплейс](https://github.com/capsgame/capsgame/wiki/%D0%9C%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%BF%D0%BB%D0%B5%D0%B9%D1%81)
 - [Стейкинг фишек](https://github.com/capsgame/capsgame/wiki/Стейкинг-фишек)
 - [Программа амбассадоров](https://github.com/capsgame/capsgame/wiki/Программа-амбассадоров)
 - [FAQ](https://github.com/capsgame/capsgame/wiki/FAQ)
