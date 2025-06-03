@@ -36,6 +36,7 @@
 - [Leaderboard](https://github.com/capsgame/capsgame/wiki/Leaderboard)
 - [Packs](https://github.com/capsgame/capsgame/wiki/Packs)
 - [NFTs](https://github.com/capsgame/capsgame/wiki/NFTs)
+- [Marketplace](https://github.com/capsgame/capsgame/wiki/Marketplace)
 - [Cap Staking](https://github.com/capsgame/capsgame/wiki/Cap-Staking)
 - [Ambassador Program](https://github.com/capsgame/capsgame/wiki/Ambassador-Program)
 - [F.A.Q.](https://github.com/capsgame/capsgame/wiki/F.A.Q.)
