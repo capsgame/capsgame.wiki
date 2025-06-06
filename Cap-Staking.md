@@ -5,6 +5,9 @@ The minimum cap grade required for staking is Epic. There are 15 staking slots a
 * 3 slots are reserved for specific community collections, which rotate weekly.
 * 3 slots can be opened for $CG token. Each subsequent slot is higher than the previous one - 375, 750 and 1500 tokens respectively.
 * 3 slots can be opened by burning caps. To unlock the slots, you need to burn caps with a total rating of 23000/48000/70000. Only the base rating of the caps is taken into account. The ability to open slots for burning becomes available only after unlocking the slots for a token.
+
+The staking token is credited every hour individually for each cap. If you remove a cap from staking and return it to its place, the timer for this cap will reset.
+
 # Farming Speed
 Each cap has a different farming speed, depending on its grade, the popularity of its collection, and its type.
 There are three types of collections for staking:
