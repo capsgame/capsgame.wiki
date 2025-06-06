@@ -33,6 +33,7 @@ CapsGame.ton
 - [Рейтинг](https://github.com/capsgame/capsgame/wiki/Рейтинг)
 - [Паки](https://github.com/capsgame/capsgame/wiki/Паки)
 - [NFT](https://github.com/capsgame/capsgame/wiki/NFT)
+- [Стейкинг фишек](https://github.com/capsgame/capsgame/wiki/%D0%A1%D1%82%D0%B5%D0%B9%D0%BA%D0%B8%D0%BD%D0%B3-%D1%84%D0%B8%D1%88%D0%B5%D0%BA)
 - [Программа амбассадоров](https://github.com/capsgame/capsgame/wiki/Программа-амбассадоров)
 - [FAQ](https://github.com/capsgame/capsgame/wiki/FAQ)
 - [Правила](https://github.com/capsgame/capsgame/wiki/Правила)
