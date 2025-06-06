@@ -11,7 +11,7 @@ The main goal is simple: beat as many opponents as you can!
 
 # Energy
 
-Playing in Cap Madness mode costs 15 energy. This goes for your first game or if you lose and want a rematch. Energy recharges over time at a rate of 1 energy every 5 minutes.
+Playing in Cap Madness mode costs 15 energy. This goes for your first game or if you lose and want a rematch. Energy recharges over time at a rate of 1 energy every 10 minutes.
 
 # Mode Mechanics
 
