@@ -17,4 +17,4 @@ This is a place where players can freely trade in-game items without having to m
 # Features
 
 1. Commission: 9% of each sale, withheld from the seller.
-2. Lot price range: from 0.1 TON to 15 TON.
+2. Lot price range: from 0.1 TON to 99 TON.
