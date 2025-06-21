@@ -44,3 +44,4 @@
 - [Ambassador Program](https://github.com/capsgame/capsgame/wiki/Ambassador-Program)
 - [F.A.Q.](https://github.com/capsgame/capsgame/wiki/F.A.Q.)
 - [Rules](https://github.com/capsgame/capsgame/wiki/Rules)
+- [We did it!](https://github.com/capsgame/capsgame/wiki/We-did-it!)
