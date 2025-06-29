@@ -29,7 +29,7 @@
 - [Программа амбассадоров](https://github.com/capsgame/capsgame/wiki/Программа-амбассадоров)
 - [FAQ](https://github.com/capsgame/capsgame/wiki/FAQ)
 - [Правила](https://github.com/capsgame/capsgame/wiki/Правила)
-- [Мы сделали!](https://github.com/capsgame/capsgame/wiki/%D0%9C%D1%8B-%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D0%BB%D0%B8!)
+- [Мы сделали!](https://github.com/capsgame/capsgame/wiki/%D0%9C%D1%8B-%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D0%BB%D0%B8)
 
 **[EN] CapsGame Wiki**
 - [Welcome to CapsGame](https://github.com/capsgame/capsgame/wiki/Welcome-to-CapsGame)
