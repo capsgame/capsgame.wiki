@@ -22,6 +22,15 @@ This page shows the history of important updates that have been introduced in Ca
 | April 10, 2025 | Comments in PvP and Exchange modes |
 | April 30, 2025 | Cap staking and token farm launch |
 | May 6, 2025 | 3D Caps |
-| May 14, 2025 | Telegram gifts farming speed boost |
+| May 13, 2025 | Buying farming slots for $CG token |
+| May 14, 2025 | Telegram reports farming speed boost |
+| May 16, 2025 | Opening slots for burning chips |
 | May 20, 2025 | In-game marketplace |
 | June 14, 2025 | Caps customization - skins and frames |
+| July 8, 2025 | Caps filter in the marketplace by collection number |
+| July 12, 2025 | Possibility to send $CG token to the game chat |
+| July 2025 | Redesign of the "Collections" menu |
+| July 2025 | Achievements (Achievements) |
+| August 2025 | Yards 2.0 |
+| September 2025 | New PVE Campaign |
+| September 2025 | New Mode |
