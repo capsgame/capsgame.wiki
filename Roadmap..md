@@ -30,7 +30,7 @@
 | July 8, 2025 | Caps filter in the marketplace by collection number |
 | July 12, 2025 | Possibility to send $CG token to the game chat |
 
-# Updates that will be included in the game and their estimated release date.
+# Updates that will be included in the game and their estimated release date
 
 | Date | Event |
 | ------------- | ------------- |
