@@ -29,12 +29,12 @@
 | June 14, 2025 | Caps customization - skins and frames |
 | July 8, 2025 | Caps filter in the marketplace by collection number |
 | July 12, 2025 | Possibility to send $CG token to the game chat |
+| July 14, 2025 | Redesign of the "Collections" menu |
 
 # Updates that will be included in the game and their estimated release date
 
 | Date | Event |
 | ------------- | ------------- |
-| July 2025 | Redesign of the "Collections" menu |
 | July 2025 | Achievements (Achievements) |
 | August 2025 | Yards 2.0 |
 | September 2025 | New PVE Campaign |
