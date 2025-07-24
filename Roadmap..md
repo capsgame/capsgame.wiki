@@ -30,6 +30,7 @@
 | July 8, 2025 | Caps filter in the marketplace by collection number |
 | July 12, 2025 | Possibility to send $CG token to the game chat |
 | July 14, 2025 | Redesign of the "Collections" menu |
+| July 24, 2025| Balance display and search by cap number have been added to the marketplace |
 
 # Updates that will be included in the game and their estimated release date
 
