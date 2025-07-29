@@ -31,12 +31,12 @@
 | July 12, 2025 | Possibility to send $CG token to the game chat |
 | July 14, 2025 | Redesign of the "Collections" menu |
 | July 24, 2025| Balance display and search by cap number have been added to the marketplace |
+| July 28, 2025 | Achievements |
 
 # Updates that will be included in the game and their estimated release date
 
 | Date | Event |
 | ------------- | ------------- |
-| July 2025 | Achievements (Achievements) |
 | August 2025 | Yards 2.0 |
 | September 2025 | New PVE Campaign |
 | September 2025 | New Mode |
