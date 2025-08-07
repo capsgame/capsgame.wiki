@@ -27,6 +27,7 @@ Now, let's explore the world of CapsGame together!
 - [Cap Madness](https://github.com/capsgame/capsgame/wiki/Cap-Madness)
 - [Cap Upgrade](https://github.com/capsgame/capsgame/wiki/Cap-Upgrade)
 - [Cap Skins and Frames](https://github.com/capsgame/capsgame/wiki/Cap-Skins-and-Frames)
+- [Achivements](https://github.com/capsgame/capsgame/wiki/Achievements)
 - [Quests](https://github.com/capsgame/capsgame/wiki/Quests)
 - [$GUM](https://github.com/capsgame/capsgame/wiki/$GUM!)
 - [Backpack with $GUM](https://github.com/capsgame/capsgame/wiki/Backpack-with-$GUM)
