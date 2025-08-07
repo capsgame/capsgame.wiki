@@ -32,6 +32,7 @@
 | July 14, 2025 | Redesign of the "Collections" menu |
 | July 24, 2025| Balance display and search by cap number have been added to the marketplace |
 | July 28, 2025 | Achievements |
+| August 3, 2525 | Displaying the speed of farming collections in the game |
 
 # Updates that will be included in the game and their estimated release date
 
