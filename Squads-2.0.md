@@ -13,7 +13,7 @@ The old courtyards were disbanded, so you will need to create a new squad from s
 # Squad levels
 Each squad upgrade requires a certain amount of resources
 
-| squad level / Resources | $CG token | Burned caps rating |
+| Squad level / Resources | $CG token | Burned caps rating |
 | -------------- | ------------- | ------------- |
 | 1st Level | 1000 | 0 |
 | 2nd Level | 2500 | 81000 |
