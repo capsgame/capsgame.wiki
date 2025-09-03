@@ -23,7 +23,7 @@ Each squad upgrade requires a certain amount of resources
 
 As the yard level increases, unique bonuses become available to participants
 
-| Yard Level / Reward | Number of Participants | $CG Farming Bonus | Frames |
+| Squad Level / Reward | Number of Participants | $CG Farming Bonus | Frames |
 | -------------- | ------------- | ------------- |
 | 1st Level | 10 | 0 | 0 |
 | 2nd Level | 15 | 0 | 10 Base Frames, 3 Squad Frames |
