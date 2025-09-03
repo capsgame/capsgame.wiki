@@ -21,7 +21,7 @@ Each squad upgrade requires a certain amount of resources
 | 4th Level | 60000 | 540000 |
 | 5th Level | 150000 | 1350000 |
 
-As the yard level increases, unique bonuses become available to participants
+As the squad level increases, unique bonuses become available to participants
 
 
 | Squad Level / Reward | Number of Participants | $CG Farming Bonus | Frames |
