@@ -1,10 +1,14 @@
-By performing certain actions in the game, you can get achievements, each achievement opens unique frames that can be applied to caps. At the moment, the system provides 5 different achievements:
+By performing certain actions in the game, you can get achievements, each achievement opens unique frames that can be applied to caps. At the moment, the system provides 9 different achievements:
 
 - **Collector** - For the number of fully assembled collections
 - **Deal Maker** - For the number of completed exchanges
 - **Market Mover** - For the volume of purchases/sales on the in-game marketplace (in TON)
 - **Into the Madness** - For the maximum level in the "Caps Madness" mode that the player managed to reach
 - **Tower Climber** - For the number of levels completed in PvE mode
+- **CG Hustler** - For a certain speed of farming $CG tokens
+- **Bet and Regret** - For a losing streak in PvP
+- **Diamond Dead** - For the number of lost Diamond rarity caps
+- **Founder** - Awarded to the squad owner for leveling up
 
 # Features
 
@@ -22,3 +26,7 @@ By performing certain actions in the game, you can get achievements, each achiev
 | Market Mover | 15 | 50 | 150 | 250 | 500 |
 | Into the Madness | | | 15 | 20 | 25 |
 | Tower Climber | 50 | 65 | 75 | 90 | 100 |
+| CG Hustler |  | 3 | 6 | 12 | 20 |
+| Bet and Regret|  | | 10 | | |
+| Diamond Dead | 1 | 2 | 4 | 8 | 12 |
+| Founder | 2 | 3 | 4 |  | 5 |
