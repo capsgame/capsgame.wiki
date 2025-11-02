@@ -33,11 +33,13 @@
 | July 24, 2025| Balance display and search by cap number have been added to the marketplace |
 | July 28, 2025 | Achievements |
 | August 3, 2525 | Displaying the speed of farming collections in the game |
+| August 30, 2025 | Squads 2.0 |
+| October 1, 2025 | $CG Vouchers |
 
 # Updates that will be included in the game and their estimated release date
 
 | Date | Event |
 | ------------- | ------------- |
-| August 2025 | Yards 2.0 |
-| September 2025 | New PVE Campaign |
-| September 2025 | New Mode |
+| November 2025 | New PVE Campaign |
+| November 2025 | New Mode |
+| In Development | Auto-merge Caps When Crafting |
