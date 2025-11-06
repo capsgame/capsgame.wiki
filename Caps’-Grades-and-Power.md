@@ -11,4 +11,5 @@ CapsGame has 9 cap levels, each of which determines its power range in both PvE 
 | Legend  | 63 – 74 | 12000 | 12000 |
 | Legend+  | 78 – 89 | 21000 | 21000 |
 | Diamond  | 102 – 113 | 27000 | 28000 |
+
 Caps get their power at random within their grade's range, just like rolling dice to see what you land on. Say, a Common cap could score a power of 1 in one game and 12 in another.
