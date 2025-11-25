@@ -35,6 +35,8 @@
 | August 3, 2525 | Displaying the speed of farming collections in the game |
 | August 30, 2025 | Squads 2.0 |
 | October 1, 2025 | $CG Vouchers |
+| November 20, 2025 | Automated Chip Upgrade |
+| November 24, 2025 | Piggy Bank |
 
 # Updates that will be included in the game and their estimated release date
 
