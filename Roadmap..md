@@ -37,6 +37,7 @@
 | October 1, 2025 | $CG Vouchers |
 | November 20, 2025 | Automated Cap Upgrade |
 | November 24, 2025 | Piggy Bank |
+| November 25, 2025 | Attack Speed ​​Booster Rework |
 
 # Updates that will be included in the game and their estimated release date
 
