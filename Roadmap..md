@@ -44,4 +44,3 @@
 | ------------- | ------------- |
 | November 2025 | New PVE Campaign |
 | November 2025 | New Mode |
-| In Development | Auto-merge Caps When Crafting |
