@@ -35,6 +35,7 @@
 | August 3, 2525 | Displaying the speed of farming collections in the game |
 | August 30, 2025 | Squads 2.0 |
 | October 1, 2025 | $CG Vouchers |
+| October 29, 2025 | Possibility of blocking caps |
 | November 20, 2025 | Automated Cap Upgrade |
 | November 24, 2025 | Piggy Bank |
 | November 25, 2025 | Attack Speed ​​Booster Rework |
