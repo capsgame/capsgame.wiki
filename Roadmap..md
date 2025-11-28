@@ -44,5 +44,5 @@
 
 | Date | Event |
 | ------------- | ------------- |
-| November 2025 | New PVE Campaign |
-| November 2025 | New Mode |
+| December 2025 | New PVE Campaign |
+| December 2025 | New Mode |
