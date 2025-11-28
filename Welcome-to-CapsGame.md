@@ -31,6 +31,7 @@ Now, let's explore the world of CapsGame together!
 - [Achivements](https://github.com/capsgame/capsgame/wiki/Achievements)
 - [Quests](https://github.com/capsgame/capsgame/wiki/Quests)
 - [$GUM](https://github.com/capsgame/capsgame/wiki/$GUM!)
+- [Piggy Bank](https://github.com/capsgame/capsgame/wiki/Piggy-Bank)
 - [Backpack with $GUM](https://github.com/capsgame/capsgame/wiki/Backpack-with-$GUM)
 - [Leaderboard](https://github.com/capsgame/capsgame/wiki/Leaderboard)
 - [Packs](https://github.com/capsgame/capsgame/wiki/Packs)
