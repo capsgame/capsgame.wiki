@@ -12,4 +12,4 @@ If you discover any potential vulnerabilities in the app, please contact our sup
 
 We are a friendly community of like-minded individuals and want everyone to feel free and safe. Therefore, insulting other players is prohibited.
 
-Offensive and obscene comments in the PVP and Exchange sections will result in the player's comments being permanently disabled.
+Offensive and obscene comments, as well as sales messages, in the PVP and Swap sections will result in the player's comments being permanently disabled.
