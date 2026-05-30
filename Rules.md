@@ -1,4 +1,6 @@
-⚠️ CapsGame has a few rules: violation of the rules may result in a ban or loss of resources. Please make sure you read them carefully.
+⚠️ There are several rules in our game. Violating these rules may result in a permanent ban* or the loss of resources. Please read them carefully.*
+
+*Permanent ban — the suspension of all accounts created by you before and after receiving the ban.
 
 # Do Not Use Multiple Accounts
 
