@@ -7,7 +7,7 @@ Starting November 24, 2025, an in-game item, the Piggy Bank, will be added to ne
 - Every hour, $GUM accumulates in the Piggy Bank, which can be collected.
 - The maximum amount of time for collecting resources is limited and depends on the current Piggy Bank level.
 - Part of the collected $GUM is immediately transferred to the game balance, while the other part is stored in the Piggy Bank. Piggy Bank capacity = the amount of $GUM deposited into the Piggy Bank every hour * 72
-- When full, the Piggy Bank can be broken up, generating more from the accumulated $GUM. This requires a $CG token, Stars, or TON (for the web version).
+- When full, the Piggy Bank can be broken up, generating more from the accumulated $GUM. This requires a Hammer / $CG token / Stars / TON (for the web version).
 - After breaking up the Piggy Bank, accumulation begins again.
 
 # Piggy Bank Upgrades
