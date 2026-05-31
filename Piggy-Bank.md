@@ -14,7 +14,7 @@ Starting November 24, 2025, an in-game item, the Piggy Bank, will be added to ne
 
 The Piggy Bank can be upgraded - each level provides a new increase to the farming speed per hour and the Piggy Bank's capacity, as well as the maximum amount of time the $GUM can accumulate before it's collected.
 
-| Уровень копилки | $GUM/час на баланс| $GUM/час в копилку | Вместимость копилки | Время автоматического накопления | Цена улучшения | Цена улучшения USDT | Цена разбития | Цена разбития $CG
+| Piggy bank level | $GUM/hour to balance | $GUM/hour to piggy bank | Piggy bank capacity | Automatic accumulation time | Upgrade cost | Upgrade cost (USDT) | Break cost | Break cost ($CG) |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Lvl.1  | 300 | 1 000 | 72 000 | 8 ч |—|—| 60⭐️ | 340 $CG
 | Lvl.2  | 350 | 1 100 | 79 500 | 8 ч | 100⭐️ | ~1.5$ | 60⭐️ | 365 $CG
