@@ -24,15 +24,11 @@ Different score thresholds for players and squads are set in each league.
 # How the ranking table is formed 
 The ranking table is based on players' unique collections. The more caps a player has, the higher their level, and the more complete collections they have, the higher they climb in the rankings. 
 
-Rank takes into account the level of caps in your full collections. The higher the grade of your collection, the more ranking points you earn. The grade of your full collection is determined by the cap with the lowest grade in it:
-- Common: +10% of your total ranking points
-- Common+: +20% of your total ranking points
-- Rare: +30% of your total ranking points
-- Rare+: +40% of your total ranking points
-- Epic: +50% of your total ranking points
-- Epic+: +60% of your total ranking points
-- Legend: +70% of your total ranking points
-- Legend+: +80% of your total ranking points
-- Diamond: +90% of your total ranking points
+Rank takes into account the level of caps in your full collections. The higher the grade of your collection, the more ranking points you earn and the more staking boost u get. The grade of your full collection is determined by the cap with the lowest grade in it:
+- Common: +10% of your total ranking points / +1% staking speed
+- Rare: +20% of your total ranking points / +3% staking speed
+- Epic: +30% of your total ranking points / +15% staking speed
+- Legend: +50% of your total ranking points / +20% staking speed
+- Diamond: +100% of your total ranking points / +50% staking speed
 
-For example, if you’ve completed a full collection of 9 caps, with 6 Rare caps and 3 Epic caps, your collection grade would be earning you +30% of your total ranking points.
+For example, if you’ve completed a full collection of 9 caps, with 6 Rare caps and 3 Epic caps, your collection grade would be earning you +20% of your total ranking points.
