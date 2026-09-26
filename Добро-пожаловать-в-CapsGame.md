@@ -2,15 +2,15 @@
 
 Рады видеть тебя здесь! Мы — команда CapsGame, и мы надеемся, что в этой базе знаний ты найдёшь ответы на все вопросы. 
 
-Мы стараемся своевременно обновлять базу знаний, но чтобы точно ничего не пропустить, следи за последними обновлениями в [Telegram](https://t.me/CapsGameRu).
+Мы стараемся своевременно обновлять базу знаний, но чтобы точно ничего не пропустить, следи за последними обновлениями в [Telegram](https://t.me/CapsGameRu) или [X](https://x.com/CapsXGame).
 
 Чтобы предостеречь тебя от мошенников, обрати внимание на официальные ресурсы:
 
 ⚡️ Официальная NFT-коллекция: [EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd](https://getgems.io/collection/EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd)
 
-⚡️ Официальный адрес игры: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy
+⚡️ Официальный TON адрес игры: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy / capsgame.ton
+⚡️ Официальный SOL адрес игры: FkP1xbXZup9TUNJxiz5ndc31T9YarqEJhfhjqUjFGZc4 / capsgame.sol
 
-CapsGame.ton
 
 ⚡️ Веб версия игры: [play.capsgame.tg](https://play.capsgame.tg/)
 
