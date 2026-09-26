@@ -8,9 +8,8 @@ To warn you against scammers, pay attention to the official resources:
 
 :zap:️ Official NFT collection: [EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd](https://getgems.io/collection/EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd)
 
-:zap:️ Official wallet address: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy
-
-CapsGame.ton
+:zap:️ Official wallet address: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy / CapsGame.ton
+:zap:️ Official wallet address: FkP1xbXZup9TUNJxiz5ndc31T9YarqEJhfhjqUjFGZc4 / CapsGame.sol
 
 :zap:️ Web version of the game: [play.capsgame.tg](https://play.capsgame.tg/)
 
