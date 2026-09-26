@@ -9,6 +9,7 @@
 ⚡️ Официальная NFT-коллекция: [EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd](https://getgems.io/collection/EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd)
 
 ⚡️ Официальный TON адрес игры: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy / capsgame.ton
+
 ⚡️ Официальный SOL адрес игры: FkP1xbXZup9TUNJxiz5ndc31T9YarqEJhfhjqUjFGZc4 / capsgame.sol
 
 
