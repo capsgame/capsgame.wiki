@@ -5,7 +5,7 @@
 :zap:️ Official TON NFT collection: [EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd](https://getgems.io/collection/EQBAtXQZ5Xf2pBou5H7C0t1eTH4TVdV1b3vEHuwIabeB05nd)
 
 :zap:️ Official TON wallet address: EQAaQqgAg72NwiPQ1mITLrg91lYOJ7PGbJzPwLECO_IECULy / capsgame.ton
-
+:zap:️ Official SOL wallet address: FkP1xbXZup9TUNJxiz5ndc31T9YarqEJhfhjqUjFGZc4 / capsgame.sol
 **[EN] CapsGame Wiki**
 - [Welcome to CapsGame](https://github.com/capsgame/capsgame/wiki/Welcome-to-CapsGame)
 - [About CapsGame](https://github.com/capsgame/capsgame/wiki/About-CapsGame)
