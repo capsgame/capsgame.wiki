@@ -11,7 +11,3 @@ It’s a simple setup: two players, 1 to 6 caps each, and the game unfolds almos
 # Telegram Web App
 
 CapsGame is a Telegram web app that lets you play right in your messenger. This means no extra downloads, easy invites for your friends, and instant game notifications.
-
-# TON-based NFT game
-
-CapsGame is an NFT game on the TON blockchain, letting you buy packs and flip your caps into NFTs that drop right into your wallet. It's a seamless blend of gaming and blockchain technology, making it super easy for you to manage your assets without leaving the game.
