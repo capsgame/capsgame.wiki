@@ -10,4 +10,4 @@ It’s a simple setup: two players, 1 to 6 caps each, and the game unfolds almos
 
 # Telegram Web App
 
-CapsGame is a Telegram web app that lets you play right in your messenger. This means no extra downloads, easy invites for your friends, and instant game notifications.
+CapsGame is a web application available both in a browser and within Telegram that lets you play right in your messenger. This means no extra downloads, easy invites for your friends, and instant game notifications.
