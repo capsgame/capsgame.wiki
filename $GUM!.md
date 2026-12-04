@@ -6,4 +6,4 @@ $GUM lets you level up your caps. Just like in real life, higher levels need mor
 
 # How to get $GUM?
 
-You can earn $GUM by competing against virtual opponents in PvE mode, Cap Madness mode, completing quests, or collecting $GUM from your backpack.
+You can earn $GUM by competing against virtual opponents in PvE mode, Cap Madness mode, completing quests, or collecting $GUM from your backpack or play Boss mode.
