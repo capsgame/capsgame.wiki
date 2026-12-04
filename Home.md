@@ -16,6 +16,7 @@
 - [PvE: How to Play](https://github.com/capsgame/capsgame/wiki/PvE:-How-to-Play)
 - [Cap Madness](https://github.com/capsgame/capsgame/wiki/Cap-Madness)
 - [Cap Upgrade](https://github.com/capsgame/capsgame/wiki/Cap-Upgrade)
+- [Cap Upgrade 2.0](https://github.com/capsgame/capsgame/wiki/Cap-Upgrade-2.0)
 - [Cap Skins and Frames](https://github.com/capsgame/capsgame/wiki/Cap-Skins-and-Frames)
 - [Squads 2.0](https://github.com/capsgame/capsgame/wiki/Squads-2.0)
 - [Tower 2.0](https://github.com/capsgame/capsgame/wiki/Tower-2.0)
