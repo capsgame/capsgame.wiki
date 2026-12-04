@@ -7,6 +7,7 @@
 - [Swapping](https://github.com/capsgame/capsgame/wiki/Swapping)
 - [PvE: How to Play](https://github.com/capsgame/capsgame/wiki/PvE:-How-to-Play)
 - [Cap Madness](https://github.com/capsgame/capsgame/wiki/Cap-Madness)
+- [Boss Mode](https://github.com/capsgame/capsgame/wiki/Boss-Mode)
 - [Cap Upgrade](https://github.com/capsgame/capsgame/wiki/Cap-Upgrade)
 - [Cap Upgrade 2.0](https://github.com/capsgame/capsgame/wiki/Cap-Upgrade-2.0)
 - [Cap Skins and Frames](https://github.com/capsgame/capsgame/wiki/Cap-Skins-and-Frames)
