@@ -25,4 +25,13 @@ To join someone else's **public game**, you need to:
 4. Hit the "Bet" option,
 5. Choose your caps. You can select caps with the same quantity and grade. This means that if the game creator sets 2 Common caps, you can also place 2 Common caps. The game creator will see your bet and can either accept it (and the game starts) or reject it.
 
+# How to delete all your games?
+To delete all games you have created:
+1. Go to the "Play" section
+2. Open the "PVP" tab
+3. Select "My"
+4. Click the "Delete ALL games" button
+
+After that, all games you created will be deleted.
+
 If you've been invited to a **private game**, just follow the invite link and place your bet. The game creator can accept or reject your bet too. If they accept it, the game kicks off.
