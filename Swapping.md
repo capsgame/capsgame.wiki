@@ -23,4 +23,13 @@ To **make a counteroffer for a swap**, follow these steps:
 
 The creator of the swap will see your counteroffer and can either accept it (which completes the swap) or decline it.
 
+# How to delete all your games?
+To delete all games you have created:
+1. Go to the "Play" section
+2. Open the "SWAP" tab
+3. Select "My"
+4. Click the "Delete ALL games" button
+
+After that, all games you created will be deleted.
+
 ℹ️ At the moment, you can only swap an equal number of caps of the same grade. This means you can exchange 1 Common cap for 1 Common cap, and so on. More advanced swapping mechanics are currently in development.
